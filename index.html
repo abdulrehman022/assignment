@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter - Assigment</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Universal Unit Converter</h1>
+    </header>
+
+    <main>
+
+        <section class="category-box">
+            <label for="category">Category</label>
+
+            <select id="category">
+                <option value="length">Length</option>
+                <option value="mass">Mass / Weight</option>
+                <option value="temperature">Temperature</option>
+                <option value="storage">Digital Storage</option>
+            </select>
+        </section>
+
+        <section class="converter">
+
+            <div class="box">
+                <input type="number" id="leftInput" value="1">
+
+                <select id="leftUnit"></select>
+            </div>
+
+            <div class="box">
+                <input type="number" id="rightInput">
+
+                <select id="rightUnit"></select>
+            </div>
+
+        </section>
+
+        <section class="formula-box">
+            <p id="formulaText"></p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
